@@ -1,2 +1,4 @@
-# Flight-Booking-System
-The Flight Booking System is a full-stack web application. The application allows users to browse available flights, select seats through an interactive seating plan, and complete flight reservations. The project demonstrates the integration of front-end, back-end, and database technologies to create a functional booking platform.
+# NC1600-Group-project
+group project Repo for flight reservation system
+## Purpose of group project 
+In a general senese a flight management system that will allow users to book a flight by specifing parameters such as departure and arrival cities, departure and return dates, personal information, seating plan 
